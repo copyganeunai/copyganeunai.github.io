@@ -12,11 +12,14 @@ button,.download{display:block;box-sizing:border-box;text-align:center;text-deco
 .copy-hint{text-align:center;color:#9fb0ca;font-size:13px;margin:8px 0 0}
 .download{margin-top:10px;background:#2b3852;color:#f2f5fa}
 .affiliate{display:block;margin-top:12px;color:#ffd84d}
+.referral{margin-top:16px;padding-top:14px;border-top:1px solid #2b3852}
+.referral-code{font-size:22px;font-weight:800;letter-spacing:2px;text-align:center;margin:8px 0}
+.referral-btn{background:#2b3852;color:#f2f5fa}
 .disclosure{color:#aeb9cc;font-size:13px}
 details{margin-top:12px}summary{color:#9fb0ca;cursor:pointer}pre{white-space:pre-wrap;word-break:break-word;background:#0d1220;padding:14px;border-radius:10px;font-size:13px;line-height:1.6;color:#dbe4f2}
 footer{color:#7e8ca6;font-size:13px;line-height:1.6;margin-top:28px}</style></head><body><main>
 <div class="num">무료 템플릿</div><h1>복사해가는 AI</h1><p class="sub">AI에게 일 시키는 법, 복사해 갈 수 있게 매일 1개.<br>영상에서 본 템플릿 전문을 아래에서 바로 복사하세요.</p>
-<section class="card today" id="ep03" data-ep="ep03"><!-- asset:assets/03_work_guidelines.md sha256:a2511d2ec7ec --><div class="num">오늘의 템플릿</div><h2>AI에게 일 시키는 지침 6개</h2><p>AI에게 일 시킬 때마다 다시 설명하지 않게 만드는 지침 전문</p><button type="button" class="copy-btn" data-copy-event="copy-ep03" onclick="copyText(this)">지금 전문 복사하기</button><p class="copy-hint">눌러서 복사한 뒤 AI 채팅에 붙여넣으세요</p><details><summary>미리보기</summary><pre># AI에게 일 시키는 지침 6개
+<section class="card today" id="ep03" data-ep="ep03"><!-- asset:assets/03_work_guidelines.md sha256:a2511d2ec7ec --><div class="num">오늘의 템플릿</div><h2>AI에게 일 시키는 지침 6개</h2><p>AI에게 일 시킬 때마다 다시 설명하지 않게 만드는 지침 전문</p><button type="button" class="copy-btn" data-copy-event="copy-ep03" onclick="copyText(this)">지금 전문 복사하기</button><p class="copy-hint">눌러서 복사한 뒤 AI 채팅에 붙여넣으세요</p><div class="referral"><p class="disclosure">#광고 · 추천 코드를 사용하면 저도 Muse 토큰을 받습니다</p><p>Muse를 새로 시작하신다면, 가입 후 48시간 이내에 설정에서 추천인 코드를 입력하세요. 양쪽 모두 토큰을 받습니다.</p><div class="referral-code">ERL0QX</div><button type="button" class="referral-btn" data-copy-event="copy-referral" onclick="copyReferral(this)">추천인 코드 복사하기</button></div><details><summary>미리보기</summary><pre># AI에게 일 시키는 지침 6개
 
 &gt; AI에게 작업을 맡길 때 미리 정해 두면 결과물을 바로 쓸 수 있게 만드는 지침 6개 템플릿입니다. 아래 블록을 복사해 AI 채팅 첫머리나 맞춤 지침 칸에 붙여넣어 쓰세요.
 
@@ -141,7 +144,7 @@ footer{color:#7e8ca6;font-size:13px;line-height:1.6;margin-top:28px}</style></he
 <section class="card locked"><div class="num">공개 예정</div><h2>AI 방어 규칙 체크리스트</h2><p>영상이 게시되는 날 이곳에서 복사할 수 있습니다.</p></section>
 <section class="card locked"><div class="num">공개 예정</div><h2>숏츠 코드 제작 체크리스트</h2><p>영상이 게시되는 날 이곳에서 복사할 수 있습니다.</p></section>
 <section class="card locked"><div class="num">공개 예정</div><h2>구독료 1년 합계 계산표</h2><p>영상이 게시되는 날 이곳에서 복사할 수 있습니다.</p></section>
-<footer>템플릿은 무료입니다. 이 페이지에는 제휴 링크가 포함되어 있지 않습니다.<br>방문·복사 클릭 수는 쿠키 없이 익명으로 집계됩니다(GoatCounter).<br>댓글 키워드 자동 DM 안내: 템플릿 전달을 위해 계정명, 댓글·DM 발송 기록이 자동화 도구(CreatorFlow)에 저장될 수 있습니다. 전달 목적 외에는 사용하지 않으며, 삭제를 원하시면 DM으로 알려 주세요.</footer></main>
+<footer>템플릿은 무료입니다. 이 페이지에는 제휴 링크가 포함되어 있지 않으며, Muse 추천인 코드는 각 카드에 표시되어 있습니다.<br>방문·복사 클릭 수는 쿠키 없이 익명으로 집계됩니다(GoatCounter).<br>댓글 키워드 자동 DM 안내: 템플릿 전달을 위해 계정명, 댓글·DM 발송 기록이 자동화 도구(CreatorFlow)에 저장될 수 있습니다. 전달 목적 외에는 사용하지 않으며, 삭제를 원하시면 DM으로 알려 주세요.</footer></main>
 <script>
 (function(){
   var params=new URLSearchParams(location.search);
@@ -190,6 +193,13 @@ function copyText(b){
     b.textContent='복사 완료';
     if(ep)trackEvent('copy-'+ep,'복사 클릭 '+ep);
     setTimeout(function(){b.textContent='지금 전문 복사하기';},1600);
+  });
+}
+function copyReferral(b){
+  navigator.clipboard.writeText('ERL0QX').then(function(){
+    b.textContent='복사 완료';
+    trackEvent('copy-referral','추천인 코드 복사');
+    setTimeout(function(){b.textContent='추천인 코드 복사하기';},1600);
   });
 }
 document.addEventListener('click',function(e){
