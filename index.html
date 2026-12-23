@@ -19,7 +19,144 @@ button,.download{display:block;box-sizing:border-box;text-align:center;text-deco
 details{margin-top:12px}summary{color:#9fb0ca;cursor:pointer}pre{white-space:pre-wrap;word-break:break-word;background:#0d1220;padding:14px;border-radius:10px;font-size:13px;line-height:1.6;color:#dbe4f2}
 footer{color:#7e8ca6;font-size:13px;line-height:1.6;margin-top:28px}</style></head><body><main>
 <div class="num">무료 템플릿</div><h1>복사해가는 AI</h1><p class="sub">AI에게 일 시키는 법, 복사해 갈 수 있게 매일 1개.<br>영상에서 본 템플릿 전문을 아래에서 바로 복사하세요.</p>
-<section class="card today" id="ep01" data-ep="ep01"><!-- asset:assets/01_meeting_prompt.md sha256:108cf9d4bfce --><div class="num">오늘의 템플릿</div><h2>회의 메모 → 할 일 표 프롬프트</h2><p>회의 메모를 담당·할 일·기한 표로 바꾸는 프롬프트 전문</p><button type="button" class="copy-btn" data-copy-event="copy-ep01" onclick="copyText(this)">지금 전문 복사하기</button><p class="copy-hint">눌러서 복사한 뒤 AI 채팅에 붙여넣으세요</p><p class="disclosure">광고 · 제휴 링크 안내 — 아래 링크를 통해 구매가 이루어지면 운영자가 판매 수수료를 받습니다.</p><p>회의록·할 일 관리를 노션 AI로 자동화하는 같은 주제의 강의가 있습니다.</p><a class="affiliate" data-affiliate="ep01-inflearn" rel="sponsored nofollow noopener" target="_blank" href="https://inf.run/GxbU8?utm_source=copyganeunai&amp;utm_medium=site&amp;utm_content=ep01">[하루 10분] 노션 AI로 업무 자동화부터 재테크 관리까지 보러 가기 (제휴 링크)</a><div class="referral"><p class="disclosure">#광고 · 추천 코드를 사용하면 저도 Muse 토큰을 받습니다</p><p>Muse를 새로 시작하신다면, 가입 후 48시간 이내에 설정에서 추천인 코드를 입력하세요. 양쪽 모두 토큰을 받습니다.</p><div class="referral-code">ERL0QX</div><button type="button" class="referral-btn" data-copy-event="copy-referral" onclick="copyReferral(this)">추천인 코드 복사하기</button></div><details><summary>미리보기</summary><pre># 회의 메모 → 담당·할 일·기한·막힌 점 표 프롬프트
+<section class="card today" id="ep06" data-ep="ep06"><!-- asset:assets/06_multi_output_prompt.md sha256:3a0ac7b2c8ce --><div class="num">오늘의 템플릿</div><h2>입력 1개로 표·문서·할 일 3종 프롬프트</h2><p>자료 1개로 표·요약·할 일 체크리스트를 한 번에 뽑는 프롬프트 전문</p><button type="button" class="copy-btn" data-copy-event="copy-ep06" onclick="copyText(this)">지금 전문 복사하기</button><p class="copy-hint">눌러서 복사한 뒤 AI 채팅에 붙여넣으세요</p><div class="referral"><p class="disclosure">#광고 · 추천 코드를 사용하면 저도 Muse 토큰을 받습니다</p><p>Muse를 새로 시작하신다면, 가입 후 48시간 이내에 설정에서 추천인 코드를 입력하세요. 양쪽 모두 토큰을 받습니다.</p><div class="referral-code">ERL0QX</div><button type="button" class="referral-btn" data-copy-event="copy-referral" onclick="copyReferral(this)">추천인 코드 복사하기</button></div><details><summary>미리보기</summary><pre># 입력 1개 → 표·문서·할 일 3종 프롬프트
+
+&gt; 자료 1개를 붙여넣으면 담당/할 일/기한 표, 5줄 요약, 할 일 체크리스트 3종을 한 번에 뽑는 복사형 프롬프트입니다.
+
+## 바로 복사해 쓰는 프롬프트 원문
+
+```text
+아래 자료로 1) 담당/할 일/기한 표 2) 5줄 요약 3) 할 일 체크리스트를 만들어줘. 없는 정보는 &#x27;미정&#x27;.
+
+[1] 담당/할 일/기한 표
+- 열은 &#x27;담당 / 할 일 / 기한&#x27;으로 고정하세요.
+- 자료에 없는 담당·할 일·기한은 만들지 말고 &#x27;미정&#x27;으로 표시하세요.
+
+[2] 5줄 요약
+- 자료의 핵심을 정확히 5줄로 요약하세요.
+- 자료에 없는 사실·숫자·날짜를 추가하지 마세요. 없는 정보는 &#x27;미정&#x27;이라고 표시하세요.
+
+[3] 할 일 체크리스트
+- 자료에서 해야 할 일을 체크박스 목록으로 뽑으세요. 한 줄에 할 일 1개만 적으세요.
+- 담당자나 기한이 자료에 없으면 지어내지 말고 &#x27;미정&#x27;으로 표시하세요.
+- 할 일이 없으면 &#x27;할 일 없음&#x27;이라고 적으세요.
+
+공통 규칙:
+- 세 산출물 모두 같은 자료만 근거로 사용하세요. 서로 내용이 어긋나지 않게 하세요.
+- 숫자·날짜·이름은 자료에 있는 것만 그대로 쓰세요.
+
+자료:
+[여기에 자료 1개를 붙여넣으세요]
+```
+
+## 사용법
+
+1. 위 프롬프트 전체를 복사해 사용하는 AI 채팅창에 붙여넣습니다.
+2. 마지막 줄 `[여기에 자료 1개를 붙여넣으세요]`를 실제 자료(메모, 공지, 긴 글 등)로 바꿉니다.
+3. 담당/할 일/기한 표는 공유용, 5줄 요약은 보고·기록용, 할 일 체크리스트는 실행용으로 나눠 씁니다.
+4. `미정`으로 표시된 칸은 자료에 정보가 없다는 뜻입니다. 직접 확인해 채우세요.
+
+## 예시 입력 (가공된 예시입니다)
+
+```text
+신제품 출시 일정 논의
+담당: 김민수, 금요일 마감
+예산 승인 대기 중
+```
+
+## 예시 출력 (위 예시 입력 기준)
+
+### [1] 담당/할 일/기한 표
+
+| 담당 | 할 일 | 기한 |
+|---|---|---|
+| 김민수 | 신제품 출시 일정 | 금요일 |
+| 미정 | 예산 승인 | 미정 |
+
+### [2] 5줄 요약
+
+신제품 출시 일정 논의가 있었습니다.
+담당은 김민수입니다.
+마감은 금요일입니다.
+예산 승인은 대기 중입니다.
+예산 승인 담당자와 기한은 미정입니다.
+
+### [3] 할 일 체크리스트
+
+- [ ] 김민수: 신제품 출시 일정 (기한: 금요일)
+- [ ] 미정: 예산 승인 확인 (기한: 미정)
+
+&gt; 예시의 이름·내용은 설명을 위해 만든 가공 예시이며, 실제 회의 기록이 아닙니다.
+</pre></details><textarea hidden># 입력 1개 → 표·문서·할 일 3종 프롬프트
+
+&gt; 자료 1개를 붙여넣으면 담당/할 일/기한 표, 5줄 요약, 할 일 체크리스트 3종을 한 번에 뽑는 복사형 프롬프트입니다.
+
+## 바로 복사해 쓰는 프롬프트 원문
+
+```text
+아래 자료로 1) 담당/할 일/기한 표 2) 5줄 요약 3) 할 일 체크리스트를 만들어줘. 없는 정보는 &#x27;미정&#x27;.
+
+[1] 담당/할 일/기한 표
+- 열은 &#x27;담당 / 할 일 / 기한&#x27;으로 고정하세요.
+- 자료에 없는 담당·할 일·기한은 만들지 말고 &#x27;미정&#x27;으로 표시하세요.
+
+[2] 5줄 요약
+- 자료의 핵심을 정확히 5줄로 요약하세요.
+- 자료에 없는 사실·숫자·날짜를 추가하지 마세요. 없는 정보는 &#x27;미정&#x27;이라고 표시하세요.
+
+[3] 할 일 체크리스트
+- 자료에서 해야 할 일을 체크박스 목록으로 뽑으세요. 한 줄에 할 일 1개만 적으세요.
+- 담당자나 기한이 자료에 없으면 지어내지 말고 &#x27;미정&#x27;으로 표시하세요.
+- 할 일이 없으면 &#x27;할 일 없음&#x27;이라고 적으세요.
+
+공통 규칙:
+- 세 산출물 모두 같은 자료만 근거로 사용하세요. 서로 내용이 어긋나지 않게 하세요.
+- 숫자·날짜·이름은 자료에 있는 것만 그대로 쓰세요.
+
+자료:
+[여기에 자료 1개를 붙여넣으세요]
+```
+
+## 사용법
+
+1. 위 프롬프트 전체를 복사해 사용하는 AI 채팅창에 붙여넣습니다.
+2. 마지막 줄 `[여기에 자료 1개를 붙여넣으세요]`를 실제 자료(메모, 공지, 긴 글 등)로 바꿉니다.
+3. 담당/할 일/기한 표는 공유용, 5줄 요약은 보고·기록용, 할 일 체크리스트는 실행용으로 나눠 씁니다.
+4. `미정`으로 표시된 칸은 자료에 정보가 없다는 뜻입니다. 직접 확인해 채우세요.
+
+## 예시 입력 (가공된 예시입니다)
+
+```text
+신제품 출시 일정 논의
+담당: 김민수, 금요일 마감
+예산 승인 대기 중
+```
+
+## 예시 출력 (위 예시 입력 기준)
+
+### [1] 담당/할 일/기한 표
+
+| 담당 | 할 일 | 기한 |
+|---|---|---|
+| 김민수 | 신제품 출시 일정 | 금요일 |
+| 미정 | 예산 승인 | 미정 |
+
+### [2] 5줄 요약
+
+신제품 출시 일정 논의가 있었습니다.
+담당은 김민수입니다.
+마감은 금요일입니다.
+예산 승인은 대기 중입니다.
+예산 승인 담당자와 기한은 미정입니다.
+
+### [3] 할 일 체크리스트
+
+- [ ] 김민수: 신제품 출시 일정 (기한: 금요일)
+- [ ] 미정: 예산 승인 확인 (기한: 미정)
+
+&gt; 예시의 이름·내용은 설명을 위해 만든 가공 예시이며, 실제 회의 기록이 아닙니다.
+</textarea></section>
+<section class="card" id="ep01" data-ep="ep01"><!-- asset:assets/01_meeting_prompt.md sha256:108cf9d4bfce --><div class="num">템플릿 1번</div><h2>회의 메모 → 할 일 표 프롬프트</h2><p>회의 메모를 담당·할 일·기한 표로 바꾸는 프롬프트 전문</p><button type="button" class="copy-btn" data-copy-event="copy-ep01" onclick="copyText(this)">지금 전문 복사하기</button><p class="copy-hint">눌러서 복사한 뒤 AI 채팅에 붙여넣으세요</p><p class="disclosure">광고 · 제휴 링크 안내 — 아래 링크를 통해 구매가 이루어지면 운영자가 판매 수수료를 받습니다.</p><p>회의록·할 일 관리를 노션 AI로 자동화하는 같은 주제의 강의가 있습니다.</p><a class="affiliate" data-affiliate="ep01-inflearn" rel="sponsored nofollow noopener" target="_blank" href="https://inf.run/GxbU8?utm_source=copyganeunai&amp;utm_medium=site&amp;utm_content=ep01">[하루 10분] 노션 AI로 업무 자동화부터 재테크 관리까지 보러 가기 (제휴 링크)</a><div class="referral"><p class="disclosure">#광고 · 추천 코드를 사용하면 저도 Muse 토큰을 받습니다</p><p>Muse를 새로 시작하신다면, 가입 후 48시간 이내에 설정에서 추천인 코드를 입력하세요. 양쪽 모두 토큰을 받습니다.</p><div class="referral-code">ERL0QX</div><button type="button" class="referral-btn" data-copy-event="copy-referral" onclick="copyReferral(this)">추천인 코드 복사하기</button></div><details><summary>미리보기</summary><pre># 회의 메모 → 담당·할 일·기한·막힌 점 표 프롬프트
 
 &gt; 회의 메모 1개를 붙여넣으면 담당·할 일·기한·막힌 점 표로 정리하는 복사형 프롬프트입니다.
 
@@ -398,7 +535,6 @@ footer{color:#7e8ca6;font-size:13px;line-height:1.6;margin-top:28px}</style></he
 
 &gt; 이 지침은 실제로 사용 중인 작업 최적화 지침을 복사 가능한 형태로 정리한 것입니다. 모든 AI 도구에서 같은 결과가 나온다고 보장하지는 않으므로, 첫 작업 결과로 확인한 뒤 조정하세요.
 </textarea></section>
-<section class="card locked"><div class="num">공개 예정</div><h2>입력 1개로 표·문서·할 일 3종 프롬프트</h2><p>영상이 게시되는 날 이곳에서 복사할 수 있습니다.</p></section>
 <section class="card locked"><div class="num">공개 예정</div><h2>AI 방어 규칙 체크리스트</h2><p>영상이 게시되는 날 이곳에서 복사할 수 있습니다.</p></section>
 <section class="card locked"><div class="num">공개 예정</div><h2>숏츠 코드 제작 체크리스트</h2><p>영상이 게시되는 날 이곳에서 복사할 수 있습니다.</p></section>
 <section class="card locked"><div class="num">공개 예정</div><h2>구독료 1년 합계 계산표</h2><p>영상이 게시되는 날 이곳에서 복사할 수 있습니다.</p></section>
